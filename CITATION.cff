@@ -8,6 +8,7 @@ authors:
 repository-code: "https://github.com/sntntHb/hlth-20054-global-health-esc-program-lean4"
 license: MIT
 version: "1.0.0"
+doi: "10.5281/zenodo.25486697"
 date-released: "2026-12-21"
 keywords:
   - lean4
