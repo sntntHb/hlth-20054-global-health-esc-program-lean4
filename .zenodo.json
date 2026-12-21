@@ -1,0 +1,19 @@
+{
+  "title": "Pure Lean 4 Formal Resolution of HLTH-20054: Ethical, Social and Cultural Program in Global Health, Efficacy-Acceptability Supermodularity, and Trust Retention",
+  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20054: Global Health Ethical, Social and Cultural Program (Singer et al., PLOS Medicine 2007)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "lean4",
+    "formal-verification",
+    "global-health",
+    "bioethics",
+    "social-medicine",
+    "hlth-20054"
+  ]
+}
