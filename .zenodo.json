@@ -1,11 +1,11 @@
 {
-  "title": "Pure Lean 4 Formal Resolution of HLTH-20054: Ethical, Social and Cultural Program in Global Health, Efficacy-Acceptability Supermodularity, and Trust Retention",
-  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20054: Global Health Ethical, Social and Cultural Program (Singer et al., PLOS Medicine 2007)",
+  "title": "Lean 4 Elementary Ordered-Field Quantitative Model Inspired by HLTH-20054: Ethical, Social and Cultural Program in Global Health, Efficacy-Acceptability Supermodularity, and Trust Retention",
+  "description": "<p>This repository provides an elementary Lean 4 ordered-field quantitative accounting template inspired by <strong>HLTH-20054</strong> (Peter A. Singer, Andrew D. Taylor, Abdallah S. Daar, Ross E. G. Upshur, Jerome A. Singh, and James V. Lavery, <em>Grand Challenges in Global Health: The Ethical, Social and Cultural Program</em>, <em>PLOS Medicine</em>, 2007, DOI: 10.1371/journal.pmed.0040265), illustrating basic algebraic and monotonicity relationships applied to terminology from <strong>Ethical, Social and Cultural Program in Global Health, Efficacy-Acceptability Supermodularity, and Trust Retention</strong>. Scope note: these theorems are elementary algebraic identities and monotonicity properties over an arbitrary ordered field and do not resolve the underlying clinical, empirical, or public-health open questions discussed in the cited paper.</p><p>Over an arbitrary ordered field <code>K</code>, 4 main theorems are proved: (1) <code>technical_efficacy_cultural_acceptability_supermodularity</code> (technical efficacy cultural acceptability supermodularity) establishes <code>(e + de) · (a + da) − e · a = e · da + a · de + de · da ∧ e · da + a · de &lt; (e + de) · (a + da) − e · a</code>; (2) <code>community_engagement_trust_retention_bound</code> (community engagement trust retention bound) establishes <code>(1 − r1) − (1 − r2) = r2 − r1 ∧ N · r2 − N · r1 = N · (r2 − r1) ∧ N · r1 &lt; N · r2</code>; (3) <code>equitable_benefit_sharing_gap_closure</code> (equitable benefit sharing gap closure) establishes <code>CN − (CS + s) = (CN − CS) − s ∧ CN − (CS + s) &lt; CN − CS</code>; (4) <code>esc_multi_site_adoption_aggregate</code> proves that across <code>n</code> weighted strata (<code>N(i) ≥ 0</code>, <code>∑ N(i) &gt; 0</code>), uniform per-stratum gains strictly raise the weighted aggregate (<code>finSum (fun i =&gt; N i · a0 i) &lt; finSum (fun i =&gt; N i · a1 i)</code>). A concrete exact-rational witness <code>global_health_esc_witness</code> over <code>RatQ</code> verifies <code>e = 3/5, de = 1/5, a = 2/5, da = 3/10</code> satisfying <code>(e + de)·(a + da) − e·a = 8/25 ∧ e·da + a·de &lt; (e + de)·(a + da) − e·a</code>.</p><p>All proofs are machine-checked in <code>GlobalHealthESCProgramResolution.lean</code> (1,184 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), cross-checked by an independent 5,000-trial exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/hlth-20054-global-health-esc-program-lean4.</p>",
   "upload_type": "software",
   "license": "MIT",
   "creators": [
     {
-      "name": "sntntHb"
+      "name": "Takeyama, Keito"
     }
   ],
   "keywords": [
@@ -15,5 +15,12 @@
     "bioethics",
     "social-medicine",
     "hlth-20054"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1371/journal.pmed.0040265",
+      "relation": "references",
+      "scheme": "doi"
+    }
   ]
 }
